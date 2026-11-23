@@ -1,0 +1,533 @@
+[
+  {
+    "_id": {
+      "$oid": "6b0452f6ac98820b386f97bc"
+    },
+    "fecha": {
+      "$date": "2026-11-23T14:51:34.442Z"
+    },
+    "pregunta": "¿En qué localidades trabaja Adaix Canals?",
+    "respuesta": "Adaix Canals desarrolla su actividad principalmente en **Canals** y su entorno, especialmente en la comarca de **La Costera** y poblaciones próximas [Fuente 1].\n\nEntre los municipios donde se han realizado gestiones o comercializaciones se encuentran:\n*   L'Alcúdia de Crespins\n*   Xàtiva\n*   Montesa\n*   El Genovés\n*   Moixent\n\nAdemás, también se han tratado propiedades o consultas relacionadas con **Anna** y **Enguera** [Fuente 1]. Es importante destacar que esto no implica que todas estas localidades tengan permanentemente inmuebles disponibles [Fuente 1].",
+    "modo": "rag",
+    "score_maximo": 0.9245321750640869,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Zona en la que trabajamos",
+        "score": 0.9245321750640869
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Ayuda para alquilar",
+        "score": 0.883597195148468
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b04530bac98820b386f97bd"
+    },
+    "fecha": {
+      "$date": "2026-11-23T14:51:55.783Z"
+    },
+    "pregunta": "Que es Adaix Canals?",
+    "respuesta": "Adaix Canals es una agencia inmobiliaria familiar situada en Canals, provincia de Valencia, que forma parte de la red de franquicias Adaix [Fuente 2]. Su actividad se centra en la intermediación y comercialización de inmuebles, así como en acompañar a propietarios, compradores e inquilinos durante las gestiones vinculadas a cada operación, destacando por su trato cercano, confianza y comunicación clara [Fuente 2].",
+    "modo": "rag",
+    "score_maximo": 0.8884918093681335,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Zona en la que trabajamos",
+        "score": 0.8884918093681335
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Quiénes somos",
+        "score": 0.8852172493934631
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b04534cac98820b386f97be"
+    },
+    "fecha": {
+      "$date": "2026-11-23T14:53:00.295Z"
+    },
+    "pregunta": "que precios tiene de comision?",
+    "respuesta": "El contexto proporcionado no contiene información sobre los precios o porcentajes de comisión de la agencia.\n\nLas fuentes disponibles solo detallan aspectos relacionados con la cantidad de arras [Fuente 1] y las implicaciones fiscales para el vendedor [Fuente 2], pero no mencionan las tarifas de honorarios ni las comisiones aplicables.",
+    "modo": "rag",
+    "score_maximo": 0.7944457530975342,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "02_compraventas.md",
+        "seccion": "Compraventa inmobiliaria: proceso, contratos y documentación > Cuánto se entrega en concepto de arras",
+        "score": 0.7944457530975342
+      },
+      {
+        "documento": "02_compraventas.md",
+        "seccion": "Compraventa inmobiliaria: proceso, contratos y documentación > Impuestos para el vendedor",
+        "score": 0.7657066583633423
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b04536fac98820b386f97bf"
+    },
+    "fecha": {
+      "$date": "2026-11-23T14:53:35.192Z"
+    },
+    "pregunta": "Que es una direccion IP?",
+    "respuesta": "Una **dirección IP** (del inglés *Internet Protocol*) es un número único que identifica a cada dispositivo conectado a una red que utiliza el protocolo de Internet. Puedes pensar en ella como la \"dirección postal\" de tu dispositivo en la red: es lo que permite que tu ordenador, teléfono o cualquier otro equipo pueda enviar y recibir datos a través de Internet.\n\nExisten principalmente dos tipos de direcciones IP:\n\n1.  **IPv4**: Es el formato más antiguo y común. Se compone de cuatro grupos de números separados por puntos (por ejemplo, `192.168.1.1`).\n2.  **IPv6**: Es el formato más reciente, diseñado para resolver la escasez de direcciones IPv4. Es mucho más largo y utiliza números y letras hexadecimales separados por dos puntos (por ejemplo, `2001:0db8:85a3::8a2e:0370:7334`).\n\nAdemás, las direcciones IP pueden ser:\n*   **Públicas**: Asignadas por tu proveedor de internet (ISP) y visibles en la red global de Internet.\n*   **Privadas**: Usadas dentro de una red local (como tu casa u oficina) para identificar dispositivos internos, sin que sean visibles directamente desde Internet.\n\nEn resumen, sin una dirección IP, tus dispositivos no podrían comunicarse entre sí ni acceder a los servicios de Internet.",
+    "modo": "modelo",
+    "score_maximo": 0.6355177164077759,
+    "umbral_rag": 0.7,
+    "fuentes": []
+  },
+  {
+    "_id": {
+      "$oid": "6b0453daac98820b386f97c0"
+    },
+    "fecha": {
+      "$date": "2026-11-23T14:55:22.509Z"
+    },
+    "pregunta": "Que hacen en la empresa?",
+    "respuesta": "Como asistente general, no tengo acceso a la información interna o específica de la empresa **Adaix Canals** para describir con precisión sus servicios actuales, especialización o ubicación exacta.\n\nSin embargo, basándome en el nombre y el sector inmobiliario, es probable que se trate de una **inmobiliaria** o una **gestora de propiedades** que ofrezca servicios típicos del sector, tales como:\n\n*   **Venta de inmuebles:** Asesoramiento a vendedores y compradores de casas, pisos, locales o terrenos.\n*   **Alquiler de propiedades:** Gestión de alquileres residenciales o comerciales.\n*   **Gestión de propiedades:** Administración de edificios o comunidades de propietarios.\n*   **Asesoría inmobiliaria:** Valoración de inmuebles, tramitación de hipotecas o asesoramiento legal básico.\n\nPara obtener información precisa sobre sus servicios, zonas de actuación o contacto, te recomiendo:\n1.  Visitar su **web oficial** (si la tienen).\n2.  Consultar sus **perfiles en redes sociales** (LinkedIn, Facebook, Instagram).\n3.  Llamar directamente a su **oficina** o enviar un correo electrónico.\n\n¿Te gustaría que te ayude a redactar un correo de contacto para preguntarles por sus servicios?",
+    "modo": "modelo",
+    "score_maximo": 0.6820582151412964,
+    "umbral_rag": 0.7,
+    "fuentes": []
+  },
+  {
+    "_id": {
+      "$oid": "6b04543e4d5fed14b79cdc7c"
+    },
+    "fecha": {
+      "$date": "2026-11-23T14:57:02.816Z"
+    },
+    "pregunta": "¿Qué tipo de inmuebles gestiona Adaix Canals?",
+    "respuesta": "El contexto proporcionado no especifica explícitamente qué tipos de inmuebles gestiona Adaix Canals (por ejemplo, si son exclusivamente viviendas, locales comerciales, o terrenos).\n\nSin embargo, el texto menciona que se han tratado \"propiedades o consultas\" en municipios como L'Alcúdia de Crespins, Xàtiva, Montesa, El Genovés y Moixent [Fuente 2]. Además, al describir el proceso de valoración, se utiliza como ejemplo una \"vivienda singular, como un ático dúplex amueblado con acabados superiores\", lo que sugiere que manejan viviendas con características específicas, aunque no se detalla el catálogo completo de tipos de inmuebles [Fuente 1].",
+    "modo": "rag",
+    "score_maximo": 0.9045220017433167,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Valoración orientativa de una propiedad",
+        "score": 0.9045220017433167
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Zona en la que trabajamos",
+        "score": 0.8955581784248352
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b0454584d5fed14b79cdc7d"
+    },
+    "fecha": {
+      "$date": "2026-11-23T14:57:28.429Z"
+    },
+    "pregunta": "¿Qué servicios ofrece Adaix Canals a una persona que quiere vender su vivienda?",
+    "respuesta": "Para un propietario que desea vender su vivienda, Adaix Canals ofrece los siguientes servicios de orientación y gestión:\n\n*   **Preparación comercial del inmueble:** Incluye la recopilación de datos y características, la toma de fotografías, la redacción de la descripción, la fijación del precio de salida y la difusión del anuncio [Fuente 2].\n*   **Gestión del proceso de venta:** Se atienden las consultas de los interesados, se organizan las visitas al inmueble y se realiza el seguimiento de las negociaciones [Fuente 2].\n*   **Gestión documental:** Se realiza el seguimiento de la documentación necesaria para avanzar hacia la compraventa [Fuente 2].",
+    "modo": "rag",
+    "score_maximo": 0.8837617635726929,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Ayuda para comprar una vivienda",
+        "score": 0.8837617635726929
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Ayuda para vender una vivienda",
+        "score": 0.872757613658905
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b0454694d5fed14b79cdc7e"
+    },
+    "fecha": {
+      "$date": "2026-11-23T14:57:45.103Z"
+    },
+    "pregunta": "Tengo una casa que quiero poner en el mercado, ¿cómo podéis ayudarme?",
+    "respuesta": "Para ayudarte a poner tu casa en el mercado, el proceso comienza normalmente recopilando información sobre el inmueble y la situación de la propiedad [Fuente 1]. Es conveniente identificar a los titulares, comprobar la descripción registral y catastral, y conocer si existen cargas, herencias pendientes, discrepancias de superficie o limitaciones de uso [Fuente 1]. En Adaix Canals se han tratado operaciones en las que estas comprobaciones resultaron relevantes antes de comprometer una fecha de escritura [Fuente 1].\n\nAdemás, en cuanto a la formalización, no existe una cantidad única que la agencia imponga para todas las compraventas en concepto de arras [Fuente 2]. Se considera conveniente negociar una cantidad suficientemente significativa respecto al precio de la operación, valorando la situación particular y los riesgos asumidos [Fuente 2]. El importe, su destino y las condiciones de devolución deben quedar expresamente recogidos en el acuerdo [Fuente 2].",
+    "modo": "rag",
+    "score_maximo": 0.7253153920173645,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "02_compraventas.md",
+        "seccion": "Compraventa inmobiliaria: proceso, contratos y documentación > Primeros pasos para vender una propiedad",
+        "score": 0.7253153920173645
+      },
+      {
+        "documento": "02_compraventas.md",
+        "seccion": "Compraventa inmobiliaria: proceso, contratos y documentación > Cuánto se entrega en concepto de arras",
+        "score": 0.7223278284072876
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b0454854d5fed14b79cdc7f"
+    },
+    "fecha": {
+      "$date": "2026-11-23T14:58:13.883Z"
+    },
+    "pregunta": "¿Qué diferencia existe entre una hipoteca fija y una variable?",
+    "respuesta": "No hay información disponible en el contexto interno proporcionado para responder a esta pregunta. Las fuentes [Fuente 1] y [Fuente 2] abordan temas relacionados con las cláusulas de denegación de préstamos, la devolución de cantidades, la diferenciación entre precio del inmueble y desembolso total, y el reparto de gastos notariales, registrales e hipotecarios, pero no contienen detalles sobre las diferencias entre hipotecas fijas y variables.",
+    "modo": "rag",
+    "score_maximo": 0.7677929401397705,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "02_compraventas.md",
+        "seccion": "Compraventa inmobiliaria: proceso, contratos y documentación > Arras y financiación hipotecaria",
+        "score": 0.7677929401397705
+      },
+      {
+        "documento": "02_compraventas.md",
+        "seccion": "Compraventa inmobiliaria: proceso, contratos y documentación > Hipoteca y gastos de la operación",
+        "score": 0.7481228113174438
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b0454be4d5fed14b79cdc80"
+    },
+    "fecha": {
+      "$date": "2026-11-23T14:59:10.636Z"
+    },
+    "pregunta": "¿Cómo funciona una red neuronal artificial?",
+    "respuesta": "Una red neuronal artificial (RNA) es un modelo computacional inspirado en la estructura y el funcionamiento del cerebro humano, aunque simplificado y adaptado para procesar datos numéricos. Su objetivo principal es aprender patrones a partir de ejemplos (datos) para realizar tareas como clasificación, predicción o reconocimiento de imágenes.\n\nAquí te explico cómo funciona de manera sencilla, paso a paso:\n\n### 1. Componentes básicos\nUna RNA está compuesta por **neuronas artificiales** (también llamadas nodos o unidades) organizadas en capas:\n*   **Capa de entrada (Input):** Recibe los datos brutos (por ejemplo, píxeles de una imagen o números de una tabla).\n*   **Capas ocultas (Hidden):** Son las capas intermedias donde ocurre la mayor parte del \"aprendizaje\". Aquí se transforman los datos para extraer características complejas.\n*   **Capa de salida (Output):** Produce el resultado final (por ejemplo, \"gato\" o \"perro\", o un precio estimado).\n\n### 2. Conexiones y pesos\nCada neurona de una capa está conectada con las neuronas de la capa siguiente. Cada conexión tiene un **peso** (un número que indica la importancia de esa conexión). Estos pesos son los parámetros que la red ajusta durante el entrenamiento.\n\n### 3. El proceso de propagación hacia adelante (Forward Propagation)\nCuando los datos entran en la red:\n1.  Cada neurona recibe las señales de las neuronas de la capa anterior.\n2.  Multiplica cada señal por su peso correspondiente y las suma.\n3.  A esta suma se le añade un **sesgo** (bias), un valor constante que ayuda a ajustar la activación.\n4.  El resultado se pasa por una **función de activación** (como ReLU, Sigmoid o Tanh). Esta función introduce no linealidad, permitiendo que la red aprenda relaciones complejas. Sin ella, la red solo podría aprender relaciones lineales simples.\n5.  El resultado se envía a la siguiente capa.\n\n### 4. El entrenamiento: Retropropagación (Backpropagation)\nLa red no nace sabiendo; debe aprender. Esto se hace mediante un algoritmo llamado **retropropagación**:\n1.  La red hace una predicción inicial.\n2.  Se compara esa predicción con el resultado correcto (la \"etiqueta\" real) usando una **función de pérdida** (loss function), que mide el error.\n3.  El algoritmo calcula cómo cambiar los pesos para reducir ese error (usando el gradiente descendente).\n4.  Los pesos se ajustan ligeramente en la dirección que minimiza el error.\n5.  Este proceso se repite miles o millones de veces con diferentes ejemplos hasta que la red mejora significativamente.\n\n### 5. Ejemplo práctico\nImagina que quieres enseñarle a una red a reconocer gatos:\n*   **Entrada:** Píxeles de una foto.\n*   **Capas ocultas:** Las primeras capas detectan bordes simples (líneas, curvas). Las capas más profundas detectan formas complejas (ojos, orejas, pelaje).\n*  ",
+    "modo": "modelo",
+    "score_maximo": 0.6422024369239807,
+    "umbral_rag": 0.7,
+    "fuentes": []
+  },
+  {
+    "_id": {
+      "$oid": "6b0454cc4d5fed14b79cdc81"
+    },
+    "fecha": {
+      "$date": "2026-11-23T14:59:24.710Z"
+    },
+    "pregunta": "¿Cuántas viviendas tiene disponibles Adaix Canals actualmente?",
+    "respuesta": "El contexto interno proporcionado no especifica la cantidad exacta de viviendas disponibles actualmente en Adaix Canals.\n\nEl documento indica que la actividad se desarrolla principalmente en Canals y su entorno, y menciona que \"Esto no significa que todas las localidades tengan permanentemente inmuebles disponibles\" [Fuente 2]. Sin embargo, no se ofrece un inventario numérico actualizado de las propiedades en oferta.",
+    "modo": "rag",
+    "score_maximo": 0.8377082943916321,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Ayuda para alquilar",
+        "score": 0.8377082943916321
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Zona en la que trabajamos",
+        "score": 0.837405800819397
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b0454f14d5fed14b79cdc82"
+    },
+    "fecha": {
+      "$date": "2026-11-23T15:00:01.857Z"
+    },
+    "pregunta": "¿Qué tipo de inmuebles gestiona Adaix Canals?¿Qué tipo de inmuebles gestiona Adaix Canals?",
+    "respuesta": "Adaix Canals gestiona una variedad de inmuebles que incluye pisos, casas de pueblo, viviendas unifamiliares, áticos y dúplex, edificios completos, locales comerciales, trasteros, parcelas urbanas y fincas rústicas. Además, la agencia también ha tratado oportunidades de obra nueva [Fuente 1].",
+    "modo": "rag",
+    "score_maximo": 0.8865857124328613,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Qué tipo de inmuebles gestionamos",
+        "score": 0.8865857124328613
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Cómo se prepara un anuncio",
+        "score": 0.877439558506012
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b04550a4d5fed14b79cdc83"
+    },
+    "fecha": {
+      "$date": "2026-11-23T15:00:26.808Z"
+    },
+    "pregunta": "¿Qué es el euríbor?",
+    "respuesta": "El **Euríbor** (acrónimo de *Euro Interbank Offered Rate*) es el tipo de interés al que los bancos se prestan dinero entre sí a corto plazo en la zona del euro.\n\nEn términos más sencillos, es la referencia que utilizan las entidades financieras para fijar el interés de los **préstamos hipotecarios a tipo variable** en España y en otros países de la Unión Europea que usan el euro.\n\n### ¿Cómo funciona?\n1. **Cálculo diario**: Cada día, un panel de bancos europeos envía al Euroclear (la entidad que gestiona el cálculo) el tipo de interés al que estarían dispuestos a prestar dinero a otros bancos.\n2. **Promedio**: Se calcula la media de estos tipos, excluyendo los valores extremos (los más altos y los más bajos) para evitar distorsiones.\n3. **Publicación**: El resultado se publica diariamente y se utiliza como referencia para ajustar las cuotas de las hipotecas variables.\n\n### Relación con las hipotecas\n- Si tienes una **hipoteca a tipo variable**, tu cuota se revisa periódicamente (generalmente cada 3, 6 o 12 meses) en función del Euríbor de referencia (por ejemplo, Euríbor a 3 meses, 6 meses o 12 meses).\n- **Fórmula básica**: Tu tipo de interés = Euríbor + Margen (el beneficio que te cobra el banco).\n- Si el Euríbor sube, tu cuota mensual aumenta. Si baja, tu cuota disminuye.\n\n### Contexto actual\nTras años con tipos de interés muy bajos o incluso negativos, el Euríbor ha experimentado un aumento significativo en los últimos años debido a las subidas de tipos de interés por parte del Banco Central Europeo (BCE) para combatir la inflación. Esto ha hecho que las hipotecas variables sean más caras que en el periodo anterior.\n\n> **Nota**: Aunque el Euríbor sigue siendo muy utilizado en España, en otros países de la UE se están adoptando otras referencias, como el **EONIA** (para depósitos) o el **€STR** (Euro Short-Term Rate), que es el nuevo indicador de referencia impulsado por el BCE para sustituir gradualmente al Euríbor en nuevos productos financieros.",
+    "modo": "modelo",
+    "score_maximo": 0.6518243551254272,
+    "umbral_rag": 0.7,
+    "fuentes": []
+  },
+  {
+    "_id": {
+      "$oid": "6b04555b8a057ba4a15c2ab5"
+    },
+    "fecha": {
+      "$date": "2026-11-23T15:01:47.376Z"
+    },
+    "pregunta": "¿Qué tipo de inmuebles gestiona Adaix Canals?",
+    "respuesta": "El contexto proporcionado no especifica explícitamente los tipos de inmuebles (por ejemplo, pisos, chalets, locales comerciales) que gestiona Adaix Canals.\n\nSin embargo, el texto menciona que la agencia realiza valoraciones de propiedades, citando como ejemplo una \"vivienda singular, como un ático dúplex amueblado con acabados superiores\" [Fuente 1]. Además, indica que su actividad se centra en la zona de Canals y su entorno, incluyendo municipios como L'Alcúdia de Crespins, Xàtiva, Montesa, El Genovés y Moixent [Fuente 2].",
+    "modo": "rag",
+    "score_maximo": 0.9045220017433167,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Valoración orientativa de una propiedad",
+        "score": 0.9045220017433167
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Zona en la que trabajamos",
+        "score": 0.8955581784248352
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b04556c8a057ba4a15c2ab6"
+    },
+    "fecha": {
+      "$date": "2026-11-23T15:02:04.013Z"
+    },
+    "pregunta": "¿Qué comisiones cobra Adaix Canals?",
+    "respuesta": "No se dispone de información en el contexto interno proporcionado sobre las comisiones que cobra Adaix Canals. Las fuentes [Fuente 1] y [Fuente 2] describen únicamente la zona de trabajo de la agencia y el proceso de gestión de alquileres (incluyendo la posible intervención de una aseguradora de impago), pero no mencionan tarifas, honorarios ni porcentajes de comisión.",
+    "modo": "rag",
+    "score_maximo": 0.9001389741897583,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Zona en la que trabajamos",
+        "score": 0.9001389741897583
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Ayuda para alquilar",
+        "score": 0.8985362648963928
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b0455778a057ba4a15c2ab7"
+    },
+    "fecha": {
+      "$date": "2026-11-23T15:02:15.435Z"
+    },
+    "pregunta": "¿Qué diferencia hay entre una hipoteca fija y una variable?",
+    "respuesta": "No hay información en el contexto interno proporcionado que explique la diferencia entre una hipoteca fija y una variable.\n\nLas fuentes disponibles solo mencionan que, cuando el comprador depende de una hipoteca, es importante aclarar qué ocurre si el banco deniega el préstamo, contemplando cláusulas específicas con requisitos de acreditación y plazos para la devolución de cantidades [Fuente 1]. Además, señalan que el comprador debe diferenciar el precio del inmueble del desembolso total, ya que pueden intervenir impuestos, gastos notariales y registrales, y costes vinculados a la financiación, cuyo reparto legal no es necesariamente igual al de una compra sin préstamo [Fuente 2]. Sin embargo, no se detallan las características técnicas de los tipos de interés fijos o variables.",
+    "modo": "rag",
+    "score_maximo": 0.7667843699455261,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "02_compraventas.md",
+        "seccion": "Compraventa inmobiliaria: proceso, contratos y documentación > Arras y financiación hipotecaria",
+        "score": 0.7667843699455261
+      },
+      {
+        "documento": "02_compraventas.md",
+        "seccion": "Compraventa inmobiliaria: proceso, contratos y documentación > Hipoteca y gastos de la operación",
+        "score": 0.748410165309906
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b0455d52d66cfc8186dcf28"
+    },
+    "fecha": {
+      "$date": "2026-11-23T15:03:49.894Z"
+    },
+    "pregunta": "¿Qué tipo de inmuebles gestiona Adaix Canals?",
+    "respuesta": "Adaix Canals gestiona una amplia variedad de inmuebles, incluyendo pisos, casas de pueblo, viviendas unifamiliares, áticos y dúplex, edificios completos, locales comerciales, trasteros, parcelas urbanas y fincas rústicas. Además, también se han tratado oportunidades de obra nueva [Fuente 4].",
+    "modo": "rag",
+    "score_maximo": 0.9045220017433167,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Valoración orientativa de una propiedad",
+        "score": 0.9045220017433167
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Zona en la que trabajamos",
+        "score": 0.8955581784248352
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Ayuda para alquilar",
+        "score": 0.8918094635009766
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Qué tipo de inmuebles gestionamos",
+        "score": 0.8909169435501099
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Ayuda para comprar una vivienda",
+        "score": 0.890695333480835
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b0455e62d66cfc8186dcf29"
+    },
+    "fecha": {
+      "$date": "2026-11-23T15:04:06.911Z"
+    },
+    "pregunta": "¿Qué comisiones cobra Adaix Canals?",
+    "respuesta": "El contexto proporcionado no contiene información sobre las comisiones o honorarios que cobra Adaix Canals.\n\nSegún la documentación interna, si una persona pregunta por honorarios definitivos, la respuesta debe distinguir entre información general y datos que requieren comprobación individual con la agencia, ya que la base de conocimiento no proporciona acceso automático a contratos firmados ni expedientes privados [Fuente 3].",
+    "modo": "rag",
+    "score_maximo": 0.9001389741897583,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Zona en la que trabajamos",
+        "score": 0.9001389741897583
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Ayuda para alquilar",
+        "score": 0.8985362648963928
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Límites de la información del asistente",
+        "score": 0.8799833655357361
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Cómo se prepara un anuncio",
+        "score": 0.8797235488891602
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Quiénes somos",
+        "score": 0.8795535564422607
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b0456022d66cfc8186dcf2a"
+    },
+    "fecha": {
+      "$date": "2026-11-23T15:04:34.270Z"
+    },
+    "pregunta": "¿Qué diferencia hay entre una hipoteca fija y una variable?",
+    "respuesta": "El contexto interno proporcionado no contiene información sobre las diferencias entre una hipoteca fija y una variable.\n\nLas fuentes disponibles tratan sobre:\n*   Las cláusulas específicas en contratos de arras cuando el banco deniega el préstamo [Fuente 1].\n*   La diferenciación entre el precio del inmueble y el desembolso total, incluyendo impuestos y gastos notariales [Fuente 2].\n*   La definición de arras y sus consecuencias en caso de desistimiento [Fuente 3].\n*   Los impuestos para el vendedor [Fuente 4].\n*   La revisión previa de gastos y condiciones de financiación antes de comprar [Fuente 5].\n\nNinguna de estas fuentes detalla las características técnicas de los tipos de interés (fijo vs. variable).",
+    "modo": "rag",
+    "score_maximo": 0.7667843699455261,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "02_compraventas.md",
+        "seccion": "Compraventa inmobiliaria: proceso, contratos y documentación > Arras y financiación hipotecaria",
+        "score": 0.7667843699455261
+      },
+      {
+        "documento": "02_compraventas.md",
+        "seccion": "Compraventa inmobiliaria: proceso, contratos y documentación > Hipoteca y gastos de la operación",
+        "score": 0.748410165309906
+      },
+      {
+        "documento": "02_compraventas.md",
+        "seccion": "Compraventa inmobiliaria: proceso, contratos y documentación > Qué son las arras",
+        "score": 0.7202099561691284
+      },
+      {
+        "documento": "02_compraventas.md",
+        "seccion": "Compraventa inmobiliaria: proceso, contratos y documentación > Impuestos para el vendedor",
+        "score": 0.7125850915908813
+      },
+      {
+        "documento": "02_compraventas.md",
+        "seccion": "Compraventa inmobiliaria: proceso, contratos y documentación > Qué debe revisar quien compra",
+        "score": 0.7124148607254028
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b0456e248392c20bf2e126c"
+    },
+    "fecha": {
+      "$date": "2026-11-23T15:08:18.389Z"
+    },
+    "pregunta": "¿Qué comisiones cobra Adaix Canals?",
+    "respuesta": "El contexto proporcionado no contiene información sobre las comisiones o honorarios que cobra Adaix Canals.\n\nSegún la [Fuente 3], si una persona pregunta por honorarios definitivos, la respuesta debe distinguir entre información general y datos que requieren comprobación individual con la agencia, ya que esta base de conocimiento no proporciona acceso automático a contratos firmados ni expedientes privados. Por lo tanto, no puedo facilitar los porcentajes o tarifas específicas sin inventar información.",
+    "modo": "rag",
+    "score_maximo": 0.9001389741897583,
+    "umbral_rag": 0.7,
+    "fuentes": [
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Zona en la que trabajamos",
+        "score": 0.9001389741897583
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Ayuda para alquilar",
+        "score": 0.8985362648963928
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Límites de la información del asistente",
+        "score": 0.8799833655357361
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Cómo se prepara un anuncio",
+        "score": 0.8797235488891602
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Quiénes somos",
+        "score": 0.8795535564422607
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Herramientas de trabajo",
+        "score": 0.8788920640945435
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Seguimiento de una operación",
+        "score": 0.8770871162414551
+      },
+      {
+        "documento": "01_agencia.md",
+        "seccion": "Adaix Canals: agencia, servicios y atención al cliente > Valoración orientativa de una propiedad",
+        "score": 0.8711893558502197
+      }
+    ]
+  }
+]

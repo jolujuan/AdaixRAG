@@ -1,0 +1,22 @@
+services:
+  mongodb:
+    image: mongodb/mongodb-atlas-local:preview
+    container_name: mongodb-rag
+    hostname: mongodb
+    environment:
+      MONGODB_INITDB_ROOT_USERNAME: admin
+      MONGODB_INITDB_ROOT_PASSWORD: mongo2026
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+      - mongodb_config:/data/configdb
+      - mongodb_search:/data/mongot
+    security_opt:
+      - apparmor=unconfined
+    restart: unless-stopped
+
+volumes:
+  mongodb_data:
+  mongodb_config:
+  mongodb_search:
