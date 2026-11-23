@@ -1,15 +1,15 @@
 # Asistente RAG de Adaix Canals con MongoDB
 
-**Alumno:** José Luis Juan Esteve  
-**Asignatura:** Sistemas de Big Data (SBD)
+José Luis Juan Esteve  
+Sistemas de Big Data (SBD)
 
 ## 1. Descripción del proyecto
 
-Para esta actividad he creado un asistente que puede responder preguntas sobre **Adaix Canals**, una inmobiliaria de Canals (Valencia). He elegido este tema porque conozco el funcionamiento de la agencia y podía preparar documentación propia en lugar de utilizar los ejemplos de DataNova.
+Para esta actividad he creado un asistente que puede responder preguntas sobre **Adaix Canals**, una inmobiliaria de Canals (Valencia). He elegido este tema porque en la empresa familiar desde principios del año pasado y podía preparar documentación propia en lugar de utilizar los ejemplos de DataNova.
 
 La idea es que el asistente consulte primero la información que he guardado en MongoDB. Si encuentra documentos relacionados con la pregunta, los utiliza para responder con Qwen y muestra las fuentes. Si no encuentra información suficientemente relevante, responde utilizando el conocimiento general del modelo.
 
-He preparado tres documentos Markdown con información sobre la agencia, las compraventas y los alquileres. No se han incluido datos personales de clientes ni un catálogo de inmuebles actualizado.
+He preparado tres documentos Markdown con información sobre la agencia, las compraventas y los alquileres. No se han incluido datos personales de clientes, el catalogo de las propiedades o información sensible del funcionamiento de la empresa.
 
 ## 2. Estructura del proyecto
 
@@ -29,6 +29,7 @@ juan_esteve_joseluis_mongodb/
 │   └── asistente.py
 └── evidencias/
     ├── informe.pdf
+    ├── consultas.json
     └── capturas/
         ├── 00_estructura_proyecto.png
         ├── 01_ingesta.png
@@ -44,6 +45,7 @@ Así queda la estructura de carpetas que he utilizado:
 - **`consulta_vectorial.py`**: comprueba que se pueden recuperar fragmentos mediante búsquedas semánticas, sin utilizar todavía Qwen.
 - **`asistente.py`**: realiza las preguntas a Qwen con o sin contexto y guarda el historial de consultas.
 - **`evidencias/informe.pdf`**: contiene ejemplos de preguntas y respuestas obtenidas durante las pruebas.
+- **`evidencias/consultas.json`**: contiene un json con las consultas exportadas.
 
 ## 3. Arquitectura y funcionamiento
 
