@@ -44,10 +44,6 @@ Cuando un inmueble ya está comprometido, la agencia procura comunicarlo de form
 
 Los precios de los anuncios pueden cambiar por decisión de la propiedad y la disponibilidad puede variar durante la comercialización. Las cifras históricas utilizadas en trabajos internos o en ejemplos no deben presentarse como ofertas actuales. Para obtener un precio de venta, alquiler o disponibilidad vigente hay que consultar la ficha actualizada de la propiedad y confirmarlo con la agencia.
 
-## Honorarios de intermediación
-
-Los honorarios se determinan conforme a las condiciones acordadas en cada encargo u operación. En documentación interna histórica de Adaix Canals aparecen referencias de compraventas al 1,5 % con un mínimo de 1.000 €, otras condiciones de exclusiva del 2,5 % y porcentajes diferentes en obra nueva. Esos importes no se consideran una tarifa pública universal ni una oferta vigente garantizada: cualquier cliente debe recibir información expresa sobre los honorarios que le correspondan, quién los paga y cuándo se devengan.
-
 ## Valoración orientativa de una propiedad
 
 Para estudiar el precio de mercado de un inmueble se consideran municipio, zona, superficies, planta, existencia de ascensor, orientación, antigüedad, estado, calidades, distribución, equipamiento y comparables disponibles. En una vivienda singular, como un ático dúplex amueblado con acabados superiores, estas particularidades pueden influir en la valoración. Una orientación comercial de precio no equivale a una tasación hipotecaria homologada.
